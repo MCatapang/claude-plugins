@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "michaels-plugins",
+  "description": "Personal collection of Claude Code plugins",
+  "owner": {
+    "name": "Michael"
+  },
+  "plugins": [
+    {
+      "name": "gws-tasks",
+      "description": "Manage Google Tasks (list, add, complete) through the Google Workspace CLI (gws)",
+      "source": "./plugins/gws-tasks",
+      "category": "productivity"
+    }
+  ]
+}

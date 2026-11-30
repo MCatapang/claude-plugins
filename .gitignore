@@ -1,0 +1,5 @@
+# Never commit Google OAuth material
+client_secret*.json
+credentials*.json
+*.enc
+.encryption_key

@@ -1,0 +1,8 @@
+{
+  "name": "gws-tasks",
+  "description": "Manage Google Tasks (list, add, complete) through the Google Workspace CLI (gws)",
+  "version": "0.1.0",
+  "author": {
+    "name": "Michael"
+  }
+}
